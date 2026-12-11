@@ -38,14 +38,45 @@ Building reliable backend systems and AI-powered services.
 
 ![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white)
 
-## Selected Projects
+## Projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [FOLIO](https://github.com/YEOJUN-KIM/FOLIO) | 투자 관리 및 모의 전략 검증 시스템 개발 중 | Python · FastAPI · PostgreSQL |
-| 틈 (Study_Poc) | 개인 맞춤형 반복 학습 서비스 | Python · FastAPI · SQLite · FSRS |
-| Life in Fantasy | 멀티플레이 RPG 게임 개발 | Godot · GDScript |
-| [JSL Project](https://github.com/hanbyungchan/JSL_Project) | 팀 웹 서비스의 백엔드 및 데이터베이스 개발 | Java · Spring |
+### [FOLIO](https://github.com/YEOJUN-KIM/FOLIO)
+
+*Personal Project · 개발 중*
+
+투자 관리 및 모의 전략 검증 시스템
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+---
+
+### [틈 (TEUM)](https://github.com/YEOJUN-KIM/Study_Poc)
+
+*Personal Project · PC & Android*
+
+개인 맞춤형 반복 학습 및 AI 학습 지원 서비스
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![FSRS](https://img.shields.io/badge/FSRS-526578?style=flat-square) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+---
+
+### [JSL Project](https://github.com/hanbyungchan/JSL_Project)
+
+*Team Project*
+
+웹 서비스 백엔드 및 데이터베이스 개발
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-526578?style=flat-square)
+
+---
+
+### Life in Fantasy
+
+*Team Project*
+
+멀티플레이 RPG 게임 개발
+
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white) ![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat-square)
 
 ## Currently Exploring
 
