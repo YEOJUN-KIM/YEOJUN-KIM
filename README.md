@@ -2,15 +2,19 @@
 
 **Backend & AI Developer**
 
-일본 IT 현장에서 소프트웨어 테스트와 실기기 통신 검증을 경험했습니다.
-현재 백엔드 개발 경험을 바탕으로 AI 기반 서비스 개발 역량을 확장하고 있습니다.
+Building reliable backend systems and AI-powered services.
 
 ## Experience
 
-- C# 기반 소프트웨어 단위 테스트 및 IPC/UDP 통신 검증
-- 센서와 수집 장치 간 데이터 정합성 확인 및 재사용 모듈 분석
-- Java / Spring 기반 팀 웹 프로젝트 백엔드 개발
-- Python 기반 에이전틱 AI 서비스 설계 및 구현 학습 중
+**Professional Experience**
+- 일본 IT 현장 실무 경험 (2025.04 ~ 2026.06)
+- C# 기반 소프트웨어 테스트 및 IPC/UDP 통신 검증
+- 실기기 데이터 정합성 검증 및 재사용 모듈 분석
+
+**Development Experience**
+- Java / Spring 기반 웹 서비스 백엔드 개발
+- Python / FastAPI 기반 서비스 설계 및 구현
+- 에이전틱 AI 서비스 개발 및 AI 기반 업무 자동화
 
 ## Tech Stack
 
