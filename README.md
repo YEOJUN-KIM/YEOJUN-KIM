@@ -42,10 +42,10 @@ Building reliable backend systems and AI-powered services.
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| FOLIO | 투자 관리 및 자동매매 시스템 개발 중 | Python · FastAPI · PostgreSQL |
+| [FOLIO](https://github.com/YEOJUN-KIM/FOLIO) | 투자 관리 및 모의 전략 검증 시스템 개발 중 | Python · FastAPI · PostgreSQL |
 | 틈 (Study_Poc) | 개인 맞춤형 반복 학습 서비스 | Python · FastAPI · SQLite · FSRS |
 | Life in Fantasy | 멀티플레이 RPG 게임 개발 | Godot · GDScript |
-| JSL Project | 팀 웹 서비스의 백엔드 및 데이터베이스 개발 | Java · Spring |
+| [JSL Project](https://github.com/hanbyungchan/JSL_Project) | 팀 웹 서비스의 백엔드 및 데이터베이스 개발 | Java · Spring |
 
 ## Currently Exploring
 
