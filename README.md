@@ -50,7 +50,7 @@ Building reliable backend systems and AI-powered services.
 
 ---
 
-### [틈 (TEUM)](https://github.com/YEOJUN-KIM/Study_Poc)
+### [틈 (TEUM)](https://github.com/YEOJUN-KIM/TEUM)
 
 *Personal Project · PC & Android*
 
